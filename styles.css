@@ -348,24 +348,21 @@
 
 
 /*  Categories / series  */
-    .post-category {
+    /* Same look as .post-date, so listings stay uniform whether or not
+       a post belongs to a series. */
+    .post-meta {
         font-size: 0.875rem;
         color: #666;
-        margin-bottom: 8px;
-        letter-spacing: 0.02em;
+        margin-bottom: 4px;
     }
 
-    .post-category a {
+    .post-meta a {
         color: #666;
         text-decoration: none;
         border-bottom: 1px solid #ccc;
     }
 
-    .post-category a:hover {
+    .post-meta a:hover {
         color: #1a1a1a;
         border-bottom-color: #1a1a1a;
-    }
-
-    .post-header .post-date {
-        margin-bottom: 8px;
     }
